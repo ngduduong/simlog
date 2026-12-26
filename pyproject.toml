@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simlog"
+version = "0.4.0"
+description = "Self-Improvement Memory for agent-harness work: root-cause log with immutable pre-run predictions, outcome scoring, and resume briefs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["agent", "harness", "rsi", "memory", "evaluation"]
+
+[project.scripts]
+simlog = "simlog.cli:main"
+simlog-mcp = "simlog.mcp_server:main"
+
+[tool.setuptools]
+packages = ["simlog"]
