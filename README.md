@@ -37,7 +37,7 @@ into a tool you run in your repo.
 ## Quickstart
 
 ```bash
-pip install simlog          # or: pip install -e . from a checkout
+pip install git+https://github.com/ngduduong/simlog   # or: pip install -e . from a checkout
 
 simlog open "premature completion" \
   --symptom "agent declares done without running commands" \
